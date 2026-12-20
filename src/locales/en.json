@@ -1,11 +1,24 @@
 {
+  "news": {
+    "title": "Recent news",
+    "paper": "New publication",
+    "project": "New project",
+    "award": "New award"
+  },
+  "controls": {
+    "close": "Close",
+    "prev": "Previous",
+    "next": "Next"
+  },
   "nav": {
+    "news": "News",
     "about": "About",
-    "experience": "Experience",
     "publications": "Publications",
-    "teaching": "Teaching",
     "projects": "Projects",
+    "teaching": "Teaching",
+    "experience": "Experience",
     "awards": "Awards",
+    "gallery": "Gallery",
     "contact": "Contact"
   },
   "hero": {
@@ -15,7 +28,8 @@
     "department": "Department of French Language and Literature",
     "institution": "School of Foreign Languages, Jinan University",
     "email": "chenziqing95@hotmail.com",
-    "research": "Research interests: FLE didactics · AI-assisted language teaching · Project-based learning",
+    "research": "Research interests",
+    "topics": ["FLE didactics","AI-assisted language teaching","Project-based learning"],
     "bilibili": "Student Videos (Bilibili)",
     "wechat": "WeChat · Claire French"
   },
@@ -25,16 +39,18 @@
       {
         "role": "Lecturer in French",
         "org": "School of Foreign Languages, Jinan University",
-        "period": "2020–present",
+        "period": "2020",
+        "ongoing": "present",
         "location": "Guangzhou, China",
         "desc": "Teaching French Listening, French as a Second Foreign Language, Tourism French and other courses. Research focuses on FLE didactics, AI-assisted language learning, and project-based pedagogy."
       },
       {
         "role": "DELF/DALF Examiner (A1–B2)",
         "org": "France Éducation International",
-        "period": "2022–present (valid until 2027)",
+        "period": "2022",
+        "ongoing": "present",
         "location": "Guangzhou, China",
-        "desc": "Certified examiner-corrector for DELF/DALF written and oral examinations at levels A1 to B2, accredited by France Éducation International."
+        "desc": "Certified by France Éducation International to assess written and oral DELF/DALF examinations at levels A1 to B2. Certification valid until 2027."
       },
       {
         "role": "Chinese–French Interpreter",
@@ -84,6 +100,7 @@
     "title": "Publications",
     "items": [
       {
+        "newsTitle": "Digital Storytelling and AI in French Language Teaching",
         "title": "Digital storytelling et IA en FLE : pratiques de réécriture et perceptions d’apprenants chinois",
         "titleFr": "Digital Storytelling and AI in French as a Foreign Language: Rewriting Practices and Chinese Learners’ Perceptions",
         "journal": "Alsic · Vol. 29, No. 1",
@@ -93,6 +110,7 @@
         "url": "https://doi.org/10.4000/16zps"
       },
       {
+        "newsTitle": "From “Add-on” to “Intrinsic”: Assessing Values Education in French Courses",
         "title": "From “Add-on” to “Intrinsic”: A Project-Based Exploration of Values Education Assessment in French Language Courses for Hong Kong, Macao, Taiwan, and Overseas Chinese Students",
         "titleFr": "",
         "journal": "Jinan Higher Education Research",
@@ -135,7 +153,7 @@
     ]
   },
   "projects": {
-    "title": "Projects",
+    "title": "Research and Teaching Projects",
     "items": [
       {
         "name": "OuiOuiAI – Intelligent French Learning Platform",
@@ -147,6 +165,7 @@
         "cta": "Try it now"
       },
       {
+        "newsTitle": "Guangdong approves a research project on foreign language teaching reform",
         "name": "Guangdong Provincial Special Project on Foreign Language Teaching Reform and Practice (General Project)",
         "desc": "Principal investigator of “From Using to Building: Vibe Coding-Driven Development and Application of AI Tools for French Language Teaching” (No. 2026GJWY013). The project uses two cycles of action research with OuiOuiAI to support French listening, corrective feedback and sustained review, while documenting a teacher-led workflow for developing language-learning tools.",
         "year": "2026–present",
@@ -185,6 +204,8 @@
     "items": [
       {
         "year": "2026",
+        "newsTitle": "Third prize in Jinan University’s essay competition on educational evaluation reform for two consecutive years",
+        "newsMeta": "2025 · 2026",
         "desc": "Third Prize, Jinan University Essay Competition on Educational Evaluation Reform — “From ‘Add-on’ to ‘Intrinsic’: A Project-Based Exploration of Values Education Assessment in French Language Courses for Hong Kong, Macao, Taiwan, and Overseas Chinese Students”"
       },
       {
@@ -218,6 +239,7 @@
     "facultyPage": "Jinan University Faculty Profile"
   },
   "footer": {
+    "updated": "Last updated",
     "text": "Language is the bridge, culture is the shore."
   }
 }

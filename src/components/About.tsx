@@ -1,53 +1,32 @@
 import { useLang } from '../context/LangContext';
+import Section from './Section';
 
 export default function About() {
   const { t } = useLang();
-  return (
-    <section id="about" className="py-16 bg-gray-50">
-      <div className="max-w-5xl mx-auto px-6 grid md:grid-cols-3 gap-10">
-        <div className="md:col-span-2">
-          <h2 className="text-xl font-bold text-primary mb-4">{t.about.title}</h2>
-          <p className="text-gray-600 leading-relaxed text-sm text-justify">{t.about.bio}</p>
-          <a
-            href="https://www.ouiouiai.com/"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-block mt-4 text-sm text-primary hover:underline font-medium"
-          >
-            {t.about.projectLabel}
-          </a>
-        </div>
-        <div className="space-y-8">
-          <div>
-            <h3 className="text-sm font-semibold text-gray-400 uppercase tracking-widest mb-4">
-              {t.education.title}
-            </h3>
-            <div className="space-y-4">
-              {t.education.items.map((item, i) => (
-                <div key={i}>
-                  <p className="text-sm font-medium text-gray-800">{item.degree}</p>
-                  <p className="text-xs text-gray-500">{item.school}</p>
-                  <p className="text-xs text-gray-400">{item.year}</p>
-                </div>
-              ))}
-            </div>
-          </div>
-
-          <div>
-            <h3 className="text-sm font-semibold text-gray-400 uppercase tracking-widest mb-4">
-              {t.languages.title}
-            </h3>
-            <div className="space-y-2">
-              {t.languages.items.map((item, i) => (
-                <div key={i} className="flex items-center justify-between">
-                  <span className="text-sm text-gray-700">{item.lang}</span>
-                  <span className="text-xs text-gray-400">{item.level}</span>
-                </div>
-              ))}
-            </div>
-          </div>
-        </div>
+  return <Section id="about" title={t.about.title}>
+    <div className="about-grid">
+      <div>
+        <p className="bio">{t.about.bio}</p>
+        <a className="text-link" href={t.projects.items[0].url} target="_blank" rel="noopener">{t.about.projectLabel}</a>
       </div>
-    </section>
-  );
+      <aside className="about-side">
+        <h3>{t.education.title}</h3>
+        <ul className="mini-list">
+          {t.education.items.map(item => <li key={item.year}>
+            <span className="ml-main">{item.degree}</span>
+            <span className="ml-sub">{item.school}</span>
+            <span className="ml-year">{item.year}</span>
+          </li>)}
+        </ul>
+        <h3>{t.languages.title}</h3>
+        <ul className="lang-list">
+          {t.languages.items.map((item, i) => <li key={item.lang}>
+            {item.lang}
+            <span className="meter" aria-hidden="true"><i style={{ width: ['100%', '72%', '24%'][i] }}/></span>
+            <span className="ml-sub">{item.level}</span>
+          </li>)}
+        </ul>
+      </aside>
+    </div>
+  </Section>;
 }

@@ -1,4 +1,6 @@
-import { LangProvider } from './context/LangContext';
+import { useEffect } from 'react';
+import { LangProvider, useLang } from './context/LangContext';
+import News from './components/News';
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
 import About from './components/About';
@@ -12,23 +14,28 @@ import Contact from './components/Contact';
 import Footer from './components/Footer';
 
 export default function App() {
+  return <LangProvider><Site /></LangProvider>;
+}
+
+function Site() {
+  const { lang } = useLang();
+  useEffect(() => { document.documentElement.lang = lang }, [lang]);
   return (
-    <LangProvider>
-      <div className="min-h-screen">
+      <div className={'site lang-' + lang} id="top">
         <Navbar />
         <main>
           <Hero />
+          <News />
           <About />
-          <Experience />
           <Publications />
-          <Teaching />
           <Projects />
-          <Gallery />
+          <Teaching />
+          <Experience />
           <Awards />
+          <Gallery />
           <Contact />
         </main>
         <Footer />
       </div>
-    </LangProvider>
   );
 }

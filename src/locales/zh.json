@@ -1,11 +1,24 @@
 {
+  "news": {
+    "title": "近期动态",
+    "paper": "新论文",
+    "project": "新项目",
+    "award": "新获奖"
+  },
+  "controls": {
+    "close": "关闭",
+    "prev": "上一张",
+    "next": "下一张"
+  },
   "nav": {
+    "news": "动态",
     "about": "关于我",
-    "experience": "经历",
     "publications": "学术论文",
-    "teaching": "教学",
     "projects": "项目",
+    "teaching": "教学",
+    "experience": "经历",
     "awards": "荣誉",
+    "gallery": "瞬间",
     "contact": "联系"
   },
   "hero": {
@@ -15,7 +28,8 @@
     "department": "法语语言文学系",
     "institution": "暨南大学外国语学院",
     "email": "chenziqing95@hotmail.com",
-    "research": "研究方向：法语教学法 · AI辅助外语教学 · 项目式教学",
+    "research": "研究方向",
+    "topics": ["法语教学法","AI辅助外语教学","项目式教学"],
     "bilibili": "B站课堂视频",
     "wechat": "视频号·克莱尔法语"
   },
@@ -25,16 +39,18 @@
       {
         "role": "法语讲师",
         "org": "暨南大学外国语学院",
-        "period": "2020–至今",
+        "period": "2020",
+        "ongoing": "至今",
         "location": "广州",
         "desc": "承担法语听力、法语（第二外语）、旅游法语等课程教学，研究方向涵盖法语教学法、AI辅助外语教学与项目式教学。"
       },
       {
         "role": "DELF/DALF 考官（A1–B2）",
         "org": "France Éducation International",
-        "period": "2022–至今（有效期至2027年）",
+        "period": "2022",
+        "ongoing": "至今",
         "location": "广州",
-        "desc": "由法国法语教育国际授权，担任DELF/DALF法语能力考试A1至B2级别笔试与口试考官。"
+        "desc": "经 France Éducation International 授权，担任 DELF/DALF 法语能力考试 A1 至 B2 级别笔试与口试考官，资格有效期至 2027 年。"
       },
       {
         "role": "法中现场口译",
@@ -84,6 +100,7 @@
     "title": "学术论文",
     "items": [
       {
+        "newsTitle": "法语教学中的数字故事创作与人工智能",
         "title": "法语教学中的数字故事创作与人工智能：中国学习者的文本改写实践与学习体验",
         "titleFr": "Digital storytelling et IA en FLE : pratiques de réécriture et perceptions d’apprenants chinois",
         "journal": "Alsic · 第29卷第1期",
@@ -93,6 +110,7 @@
         "url": "https://doi.org/10.4000/16zps"
       },
       {
+        "newsTitle": "从“附加”走向“内生”——港澳台侨法语课程思政评价",
         "title": "从“附加”走向“内生”——港澳台侨法语课程思政评价的项目式实践探索",
         "titleFr": "",
         "journal": "暨南高教研究 · 2026年第1期",
@@ -135,7 +153,7 @@
     ]
   },
   "projects": {
-    "title": "项目",
+    "title": "科研与教学项目",
     "items": [
       {
         "name": "OuiOuiAI 法语智能学习平台",
@@ -147,6 +165,7 @@
         "cta": "立即体验"
       },
       {
+        "newsTitle": "获批广东省本科高校外语教学改革研究与实践专项课题",
         "name": "广东省本科高校“外语教学改革研究与实践”专项课题一般项目",
         "desc": "主持课题“从使用到开发：Vibe Coding驱动的法语教学AI工具建构与应用研究”（编号：2026GJWY013）。依托OuiOuiAI开展两轮行动研究，探索AI工具在法语听辨、纠错与持续复习中的应用，并总结小语种教师自主开发教学工具的实践路径。",
         "year": "2026–至今",
@@ -164,7 +183,7 @@
         "year": "2023–2025",
         "tag": "校级",
         "stats": ["33 个法语视频", "18 万+ 播放量", "4 届学生"],
-        "highlights": ["法国洛林大学课堂引用", "广州法语联盟全平台转载", "时报金牍奖优秀指导教师"]
+        "highlights": ["法国洛林大学课堂引用", "广州法语联盟全平台转载", "时报金犊奖优秀指导教师"]
       },
       {
         "name": "校级大创：影映奥运，语动校园",
@@ -185,6 +204,8 @@
     "items": [
       {
         "year": "2026",
+        "newsTitle": "连续两年获暨南大学教育评价改革主题征文三等奖",
+        "newsMeta": "2025 · 2026",
         "desc": "暨南大学教育评价改革主题征文 三等奖（《从“附加”走向“内生”——港澳台侨法语课程思政评价的项目式实践探索》）"
       },
       {
@@ -218,6 +239,7 @@
     "facultyPage": "暨南大学教师主页"
   },
   "footer": {
+    "updated": "最后更新",
     "text": "语言是桥，文化是岸。"
   }
 }

@@ -1,11 +1,24 @@
 {
+  "news": {
+    "title": "Actualités récentes",
+    "paper": "Publication",
+    "project": "Nouveau projet",
+    "award": "Distinction"
+  },
+  "controls": {
+    "close": "Fermer",
+    "prev": "Précédent",
+    "next": "Suivant"
+  },
   "nav": {
+    "news": "Actualités",
     "about": "À propos",
-    "experience": "Expériences",
     "publications": "Publications",
-    "teaching": "Enseignement",
     "projects": "Projets",
+    "teaching": "Enseignement",
+    "experience": "Expériences",
     "awards": "Distinctions",
+    "gallery": "Galerie",
     "contact": "Contact"
   },
   "hero": {
@@ -15,7 +28,8 @@
     "department": "Département de langue et littérature françaises",
     "institution": "École des langues étrangères, Université Jinan",
     "email": "chenziqing95@hotmail.com",
-    "research": "Axes de recherche : didactique du FLE · ALAO · pédagogie de projet",
+    "research": "Axes de recherche",
+    "topics": ["didactique du FLE","ALAO","pédagogie de projet"],
     "bilibili": "Vidéos étudiantes (Bilibili)",
     "wechat": "WeChat · Claire Français"
   },
@@ -25,16 +39,18 @@
       {
         "role": "Maître de conférences en français",
         "org": "École des langues étrangères, Université Jinan",
-        "period": "2020–présent",
+        "period": "2020",
+        "ongoing": "présent",
         "location": "Guangzhou, Chine",
         "desc": "Enseignement de la compréhension orale en français, du français langue étrangère et du français du tourisme. Recherches en didactique du FLE, ALAO et pédagogie de projet."
       },
       {
         "role": "Examinatrice DELF/DALF (A1–B2)",
         "org": "France Éducation International",
-        "period": "2022–présent (valable jusqu'en 2027)",
+        "period": "2022",
+        "ongoing": "présent",
         "location": "Guangzhou, Chine",
-        "desc": "Examinatrice-correctrice habilitée pour les épreuves écrites et orales du DELF/DALF aux niveaux A1 à B2, certifiée par France Éducation International."
+        "desc": "Habilitée par France Éducation International à évaluer les épreuves écrites et orales du DELF/DALF, du niveau A1 au niveau B2. Habilitation valable jusqu’en 2027."
       },
       {
         "role": "Interprète chinois–français",
@@ -84,6 +100,7 @@
     "title": "Publications",
     "items": [
       {
+        "newsTitle": "Digital storytelling et IA en FLE",
         "title": "Digital storytelling et IA en FLE : pratiques de réécriture et perceptions d’apprenants chinois",
         "titleFr": "",
         "journal": "Alsic · vol. 29, n° 1",
@@ -93,6 +110,7 @@
         "url": "https://doi.org/10.4000/16zps"
       },
       {
+        "newsTitle": "De l’« ajout » à l’« intrinsèque » : évaluer l’éducation aux valeurs en cours de français",
         "title": "De l’« ajout » à l’« intrinsèque » : une exploration par projet de l’évaluation de l’éducation aux valeurs dans les cours de français destinés aux étudiants de Hong Kong, Macao, Taïwan et aux étudiants chinois d’outre-mer",
         "titleFr": "",
         "journal": "Recherches sur l’enseignement supérieur à Jinan · n° 1, 2026",
@@ -135,7 +153,7 @@
     ]
   },
   "projects": {
-    "title": "Projets",
+    "title": "Projets de recherche et d’enseignement",
     "items": [
       {
         "name": "OuiOuiAI – Plateforme intelligente d'apprentissage du français",
@@ -147,6 +165,7 @@
         "cta": "Essayer"
       },
       {
+        "newsTitle": "Le Guangdong approuve un projet sur la réforme de l’enseignement des langues étrangères",
         "name": "Projet spécial provincial du Guangdong sur la réforme et la pratique de l’enseignement des langues étrangères dans les universités — projet général",
         "desc": "Responsable du projet « De l’utilisation au développement : conception et application d’outils d’IA pour l’enseignement du français grâce au Vibe Coding » (n° 2026GJWY013). Deux cycles de recherche-action menés avec OuiOuiAI étudient le soutien apporté à la compréhension orale, à la correction et à la révision continue, tout en formalisant une démarche de développement d’outils pédagogiques pilotée par l’enseignant.",
         "year": "2026–présent",
@@ -185,6 +204,8 @@
     "items": [
       {
         "year": "2026",
+        "newsTitle": "Pour la deuxième année consécutive, 3ᵉ prix du concours d’essais de l’Université Jinan sur la réforme de l’évaluation éducative",
+        "newsMeta": "2025 · 2026",
         "desc": "3e prix, Concours d’essais sur la réforme de l’évaluation éducative de l’Université Jinan — « De l’ajout à l’intrinsèque : une exploration par projet de l’évaluation de l’éducation aux valeurs dans les cours de français destinés aux étudiants de Hong Kong, Macao, Taïwan et aux étudiants chinois d’outre-mer »"
       },
       {
@@ -218,6 +239,7 @@
     "facultyPage": "Profil institutionnel · Université Jinan"
   },
   "footer": {
+    "updated": "Dernière mise à jour le",
     "text": "La langue est le pont, la culture est le rivage."
   }
 }

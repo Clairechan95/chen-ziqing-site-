@@ -1,20 +1,13 @@
 import { useLang } from '../context/LangContext';
+import Section from './Section';
 
 export default function Awards() {
-  const { t } = useLang();
-  return (
-    <section id="awards" className="py-16 bg-gray-50 border-t border-gray-100">
-      <div className="max-w-5xl mx-auto px-6">
-        <h2 className="text-xl font-bold text-primary mb-8">{t.awards.title}</h2>
-        <div className="space-y-3">
-          {t.awards.items.map((award, i) => (
-            <div key={i} className="flex items-baseline gap-4">
-              <span className="text-sm font-medium text-accent w-10 flex-shrink-0">{award.year}</span>
-              <span className="text-sm text-gray-600">{award.desc}</span>
-            </div>
-          ))}
-        </div>
-      </div>
-    </section>
-  );
+  const { t: { awards } } = useLang();
+  return <Section id="awards" title={awards.title} count={awards.items.length}>
+    <ul className="rows">
+      {awards.items.map(item => <li className="row award-row" key={item.year}>
+        <span className="pub-year">{item.year}</span><p>{item.desc}</p>
+      </li>)}
+    </ul>
+  </Section>;
 }

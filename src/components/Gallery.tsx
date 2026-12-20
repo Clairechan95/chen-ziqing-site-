@@ -1,61 +1,41 @@
-import { useState } from 'react';
+import { useRef, useState } from 'react';
 import { useLang } from '../context/LangContext';
+import Section, { Arrow } from './Section';
 
 export default function Gallery() {
-  const { t } = useLang();
-  const [lightbox, setLightbox] = useState<string | null>(null);
-  const [hidden, setHidden] = useState<Set<number>>(new Set());
+  const { t: { gallery, controls } } = useLang();
+  const dialog = useRef<HTMLDialogElement>(null);
+  const [index, setIndex] = useState(0);
+  const current = gallery.items[index];
+  const total = gallery.items.length;
+  const step = (delta: number) => setIndex(i => (i + delta + total) % total);
 
-  return (
-    <section id="gallery" className="py-16 bg-white border-t border-gray-100">
-      <div className="max-w-5xl mx-auto px-6">
-        <h2 className="text-xl font-bold text-primary mb-8">{t.gallery.title}</h2>
-        <div className="grid grid-cols-2 md:grid-cols-3 gap-3">
-          {t.gallery.items.map((item, i) => (
-            <div
-              key={i}
-              className={hidden.has(i) ? 'hidden' : 'flex flex-col gap-1.5'}
-            >
-              <button
-                onClick={() => setLightbox(item.src)}
-                className="group relative overflow-hidden rounded-xl aspect-[4/3] bg-gray-100 w-full"
-              >
-                <img
-                  src={item.src}
-                  alt={item.caption}
-                  className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
-                  onError={() => setHidden(prev => new Set(prev).add(i))}
-                />
-              </button>
-              <p className="text-[11px] text-gray-400 leading-snug px-0.5">{item.caption}</p>
-            </div>
-          ))}
+  return <Section id="gallery" title={gallery.title}>
+    <ul className="gallery">
+      {gallery.items.map((item, i) => <li className="g-item" key={item.src}>
+        <button onClick={() => { setIndex(i); dialog.current?.showModal() }}>
+          <span className="g-img"><img src={item.src} alt="" loading="lazy" /></span>
+          <span className="g-cap">{item.caption}</span>
+        </button>
+      </li>)}
+    </ul>
+    <dialog className="dlg" ref={dialog} aria-label={gallery.title}
+      onClick={e => { if (e.target === e.currentTarget) dialog.current?.close() }}
+      onKeyDown={e => {
+        if (e.key === 'ArrowLeft') step(-1);
+        if (e.key === 'ArrowRight') step(1);
+      }}>
+      <div className="box-in">
+        <img src={current.src} alt={current.caption} loading="lazy" />
+        <button className="x" aria-label={controls.close} onClick={() => dialog.current?.close()}>×</button>
+        <div className="box-bar">
+          <span>{index + 1} / {total}</span><p aria-live="polite">{current.caption}</p>
+          <div className="box-nav">
+            <button aria-label={controls.prev} onClick={() => step(-1)}><Arrow className="flip"/></button>
+            <button aria-label={controls.next} onClick={() => step(1)}><Arrow className="next"/></button>
+          </div>
         </div>
       </div>
-
-      {/* Lightbox */}
-      {lightbox && (
-        <div
-          className="fixed inset-0 z-50 bg-black/85 flex items-center justify-center p-4"
-          onClick={() => setLightbox(null)}
-        >
-          <img
-            src={lightbox}
-            alt=""
-            className="max-w-full max-h-[90vh] rounded-xl object-contain shadow-2xl"
-            onClick={e => e.stopPropagation()}
-          />
-          <button
-            onClick={() => setLightbox(null)}
-            className="absolute top-5 right-5 text-white/70 hover:text-white transition-colors"
-            aria-label="Close"
-          >
-            <svg className="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M6 18L18 6M6 6l12 12" />
-            </svg>
-          </button>
-        </div>
-      )}
-    </section>
-  );
+    </dialog>
+  </Section>;
 }
