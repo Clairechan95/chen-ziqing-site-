@@ -1,6 +1,6 @@
 import { useLang } from '../context/LangContext';
 
-const lastUpdated = '2026-12-20';
+const lastUpdated = '2026-12-21';
 
 export default function Footer() {
   const { t, lang } = useLang();

@@ -75,15 +75,10 @@ main { max-width:1440px; margin:0 auto }
 .stamp-wrap { width:min(100%,340px); margin:0; position:relative }
 .stamp { --r:7px; -webkit-mask:radial-gradient(var(--r) at var(--r) var(--r), #0000 97%, #000) calc(-1 * var(--r)) calc(-1 * var(--r)) / calc(3 * var(--r)) calc(3 * var(--r)) round, linear-gradient(#000 0 0) content-box; mask:radial-gradient(var(--r) at var(--r) var(--r), #0000 97%, #000) calc(-1 * var(--r)) calc(-1 * var(--r)) / calc(3 * var(--r)) calc(3 * var(--r)) round, linear-gradient(#000 0 0) content-box; filter:drop-shadow(0 18px 30px #141e3c2e); background:#fbfaf5; padding:16px; position:relative; transform:rotate(3deg) }
 .stamp img { aspect-ratio:4/5; object-fit:cover; width:100%; height:auto }
-.stamp-val { font-family:var(--display); background:#fbfaf5; justify-content:space-between; align-items:center; padding:12px 4px 2px; font-size:24px; line-height:1; display:flex }
-.pm-wrap { width:44%; color:var(--blue); pointer-events:none; position:absolute; top:60%; right:-20%; transform:rotate(-14deg) }
+.pm-wrap { width:44%; min-width:116px; color:var(--blue); pointer-events:none; position:absolute; top:60%; right:-18%; transform:rotate(-6deg) }
 .pm-wrap:before { content:""; background:#fbfaf5; border-radius:50%; position:absolute; inset:2%; box-shadow:0 10px 24px #141e3c2e }
 .postmark { width:100%; height:auto; position:relative; overflow:visible }
-.postmark text { font-family:var(--sans); font-weight:700 }
-.postmark .pm-mid { font-family:var(--display); font-size:34px; font-weight:400 }
-.postmark-spin { transform-origin:100px 100px; animation:40s linear infinite spin }
-@keyframes spin { to { transform:rotate(360deg) }
- }
+.postmark text { font:700 16px var(--sans) }
 .sec { padding:clamp(40px, 5vw, 72px) var(--pad) }
 .section-head { border-top:1px solid var(--line); justify-content:space-between; align-items:flex-end; margin-bottom:clamp(28px,4vw,52px); padding-top:20px; display:flex }
 .section-head h2 { font-family:var(--display); align-items:center; gap:16px; margin:0; font-size:clamp(40px,5vw,72px); font-weight:400; line-height:1.05; display:flex }
@@ -273,14 +268,14 @@ main { max-width:1440px; margin:0 auto }
 .stat+.stat { border-left:0; border-top:1px solid var(--hair); padding-left:0 }
 .hero-art { padding:8px 48px 12px }
 .hero { gap:28px; padding-top:32px }
-.pm-wrap { width:40%; right:-14% }
+.pm-wrap { width:46%; right:-14% }
 .st-sun { display:none }
 .box-bar { grid-template-columns:1fr auto }
 .box-bar>span { display:none }
 .window { box-shadow:6px 6px 0 var(--ink) }
  }
 @media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto }
-.st-sun,.postmark-spin { animation:none }
+.st-sun { animation:none }
 * { transition-duration:0s!important }
  }
 
@@ -289,11 +284,7 @@ main { max-width:1440px; margin:0 auto }
 .lang-switch button:focus-visible { outline-offset: -3px }
 .site { overflow-wrap: anywhere }
 .hero-name { overflow-wrap: normal }
-.stamp-val { line-height: 1.15; padding: 8px 4px 3px }
 .doodle { bottom: 7% }
-@media (max-width: 600px) {
-  .stamp-val { font-size: 20px; padding: 10px 4px 6px }
-}
 .dlg { margin: auto }
 .dlg img { margin-inline: auto }
 html:has(dialog[open]) { overflow: hidden }
