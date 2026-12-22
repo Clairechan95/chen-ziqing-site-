@@ -6,25 +6,24 @@
     "award": "Distinction"
   },
   "controls": {
+    "prevPage": "Page précédente",
+    "nextPage": "Page suivante",
+    "zoom": "Agrandir la photo",
     "close": "Fermer",
     "prev": "Précédent",
     "next": "Suivant"
   },
   "nav": {
-    "news": "Actualités",
-    "about": "À propos",
-    "publications": "Publications",
-    "projects": "Projets",
-    "teaching": "Enseignement",
-    "experience": "Expériences",
-    "awards": "Distinctions",
-    "gallery": "Galerie",
-    "contact": "Contact"
+    "top": "Accueil",
+    "research": "Recherche",
+    "teaching": "Cours",
+    "experience": "Parcours",
+    "gallery": "Galerie"
   },
   "hero": {
     "name": "Chen Ziqing",
     "nameEn": "陈子晴",
-    "title": "Maître de conférences",
+    "title": "Maître de conférences en français",
     "department": "Département de langue et littérature françaises",
     "institution": "École des langues étrangères, Université Jinan",
     "email": "chenziqing95@hotmail.com",
@@ -153,6 +152,9 @@
     ]
   },
   "projects": {
+    "academic": "Projet de recherche",
+    "practice": "Projets pédagogiques",
+    "more": "Voir les projets pédagogiques",
     "title": "Projets de recherche et d’enseignement",
     "items": [
       {

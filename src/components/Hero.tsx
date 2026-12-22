@@ -49,7 +49,6 @@ export default function Hero() {
   const h = t.hero;
   return <section className="hero">
     <div className="hero-copy">
-      <p className="hero-role">{h.title}<span className="dot"/>{h.department}</p>
       <h1 className="hero-name">
         <span className={lang === 'zh' ? 'name-main cjk' : 'name-main'}>
           {h.name}
@@ -68,14 +67,18 @@ export default function Hero() {
           {h.nameEn}
         </span>
       </h1>
-      <div className="hero-meta">
-        <p className="inst">{h.institution}</p>
-        <div className="research">{h.research}
-          <ul>{h.topics.map(topic => <li key={topic}>{topic}</li>)}</ul>
-        </div>
-        <ContactLinks compact />
+      <div className="identity">
+        <p className="hero-role">{h.title}</p>
+        <p className="inst"><span>{h.institution}</span><span>{h.department}</span></p>
       </div>
     </div>
     <Portrait />
+    <div className="hero-meta">
+      <div className="research">
+        <h2>{h.research}</h2>
+        <ul>{h.topics.map(topic => <li key={topic}>{topic}</li>)}</ul>
+      </div>
+      <ContactLinks compact />
+    </div>
   </section>;
 }

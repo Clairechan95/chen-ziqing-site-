@@ -6,25 +6,24 @@
     "award": "新获奖"
   },
   "controls": {
+    "prevPage": "上一页",
+    "nextPage": "下一页",
+    "zoom": "放大照片",
     "close": "关闭",
     "prev": "上一张",
     "next": "下一张"
   },
   "nav": {
-    "news": "动态",
-    "about": "关于我",
-    "publications": "学术论文",
-    "projects": "项目",
+    "top": "首页",
+    "research": "学术",
     "teaching": "教学",
     "experience": "经历",
-    "awards": "荣誉",
-    "gallery": "瞬间",
-    "contact": "联系"
+    "gallery": "影集"
   },
   "hero": {
     "name": "陈子晴",
     "nameEn": "Chen Ziqing",
-    "title": "讲师",
+    "title": "法语讲师",
     "department": "法语语言文学系",
     "institution": "暨南大学外国语学院",
     "email": "chenziqing95@hotmail.com",
@@ -153,6 +152,9 @@
     ]
   },
   "projects": {
+    "academic": "科研项目",
+    "practice": "教学实践",
+    "more": "查看教学项目",
     "title": "科研与教学项目",
     "items": [
       {

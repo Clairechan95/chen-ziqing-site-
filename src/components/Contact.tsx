@@ -1,6 +1,6 @@
 import { useRef } from 'react';
 import { useLang } from '../context/LangContext';
-import Section, { Arrow } from './Section';
+import { Arrow } from './Section';
 
 const orcid = '0009-0007-9834-1653';
 
@@ -8,7 +8,7 @@ export function ContactLinks({ compact = false }: { compact?: boolean }) {
   const { t } = useLang();
   const qr = useRef<HTMLDialogElement>(null);
   return <div className="hero-links">
-    {compact && <a className="btn" href={'mailto:' + t.hero.email}>{t.hero.email}</a>}
+    <a className="btn" href={'mailto:' + t.hero.email}>{t.hero.email}</a>
     <a className="btn" href={'https://orcid.org/' + orcid} target="_blank" rel="noopener">
       <span className="orcid" aria-hidden="true">iD</span>ORCID{!compact && ' ' + orcid}
     </a>
@@ -26,15 +26,4 @@ export function ContactLinks({ compact = false }: { compact?: boolean }) {
       </div>
     </dialog>
   </div>;
-}
-
-export default function Contact() {
-  const { t } = useLang();
-  return <Section id="contact" title={t.contact.title}>
-    <div className="contact-in">
-      <span className="c-label">{t.contact.email}</span>
-      <a className="big-mail" href={'mailto:' + t.hero.email}>{t.hero.email}</a>
-      <ContactLinks />
-    </div>
-  </Section>;
 }

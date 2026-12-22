@@ -1,11 +1,25 @@
 import { useLang } from '../context/LangContext';
 import Section, { Arrow } from './Section';
 
-export default function Projects() {
+export default function Projects({ research = false }: { research?: boolean }) {
   const { t: { projects } } = useLang();
-  const [platform, ...items] = projects.items;
+  const [platform, provincial, ...items] = projects.items;
 
-  return <Section id="projects" title={projects.title} count={projects.items.length}>
+  if (research) return <Section id="projects" title={projects.academic}>
+    <article className="row proj-row">
+      <div className="proj-side">
+        <span className="tag tag-blue">{provincial.tag}</span>
+        <span className="row-period">{provincial.year}</span>
+      </div>
+      <div className="proj-main">
+        <h3>{provincial.name}</h3>
+        <p className="row-desc">{provincial.desc}</p>
+        <a className="text-link" href="#practice">{projects.more} →</a>
+      </div>
+    </article>
+  </Section>;
+
+  return <Section id="practice" title={projects.practice} count={items.length + 1}>
     <article className="window">
       <div className="window-bar" aria-hidden="true">
         <span className="dots"><i/><i/><i/></span><span className="url">ouiouiai.com</span>
@@ -22,13 +36,13 @@ export default function Projects() {
       </div>
     </article>
     <ul className="rows">
-      {items.map((item, i) => <li key={item.name} className="row proj-row">
+      {items.map((item, i) => <li key={i} className="row proj-row">
         <div className="proj-side">
           <span className={'tag tag-' + ['blue','red','sun','ink'][i % 4]}>{item.tag}</span>
           <span className="row-period">{item.year}</span>
         </div>
-        <div className="proj-main">
-          <h3>{item.name}</h3>
+        <details className="proj-main">
+          <summary><h3>{item.name}</h3></summary>
           <p className="row-desc">{item.desc}</p>
           {item.stats && <div className="stats">
             {item.stats.map(stat => {
@@ -42,7 +56,7 @@ export default function Projects() {
           {item.highlights && <ul className="highlights">
             {item.highlights.map(text => <li key={text}><span aria-hidden="true">✦</span>{text}</li>)}
           </ul>}
-        </div>
+        </details>
       </li>)}
     </ul>
   </Section>;

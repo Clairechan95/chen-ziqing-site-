@@ -6,25 +6,24 @@
     "award": "New award"
   },
   "controls": {
+    "prevPage": "Previous page",
+    "nextPage": "Next page",
+    "zoom": "Enlarge photo",
     "close": "Close",
     "prev": "Previous",
     "next": "Next"
   },
   "nav": {
-    "news": "News",
-    "about": "About",
-    "publications": "Publications",
-    "projects": "Projects",
+    "top": "Home",
+    "research": "Research",
     "teaching": "Teaching",
     "experience": "Experience",
-    "awards": "Awards",
-    "gallery": "Gallery",
-    "contact": "Contact"
+    "gallery": "Gallery"
   },
   "hero": {
     "name": "Chen Ziqing",
     "nameEn": "陈子晴",
-    "title": "Lecturer",
+    "title": "Lecturer in French",
     "department": "Department of French Language and Literature",
     "institution": "School of Foreign Languages, Jinan University",
     "email": "chenziqing95@hotmail.com",
@@ -153,6 +152,9 @@
     ]
   },
   "projects": {
+    "academic": "Research project",
+    "practice": "Teaching projects",
+    "more": "View teaching projects",
     "title": "Research and Teaching Projects",
     "items": [
       {
