@@ -31,7 +31,6 @@ export default function Platform() {
         <span className="platform-name">{brand.slice(0, -2)}<span>{brand.slice(-2)}</span></span>
         {platform.name}
       </h3>
-      <p className="platform-description">{platform.desc}</p>
       <ul className="platform-tools">
         {preview.tools.map(tool => <li key={tool}>{tool}</li>)}
       </ul>
