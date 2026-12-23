@@ -191,8 +191,8 @@ main { max-width:1440px; margin:0 auto }
 .updated { margin-left:auto; font-size:13px; color:#ffffffa8 }
 .foot-row a { place-items:center; min-width:44px; min-height:44px; margin:-12px -12px -12px 0; font-size:18px; display:grid }
 .news-grid { grid-template-columns:repeat(4,minmax(0,1fr)); gap:clamp(16px,1.6vw,24px); margin:0; padding:0; list-style:none; display:grid }
-.news-card a { background:var(--paper-2); border:1px solid var(--line); border-radius:16px; flex-direction:column; gap:16px; height:100%; padding:22px 24px 18px; transition:transform .25s,box-shadow .25s; display:flex; position:relative }
-.news-card a:hover { box-shadow:6px 6px 0 var(--ink); transform:translate(-3px,-3px) }
+.news-card { background:var(--paper-2); border:1px solid var(--line); border-radius:16px; flex-direction:column; gap:16px; height:100%; padding:22px 24px 18px; transition:transform .25s,box-shadow .25s; display:flex; position:relative }
+.news-card:hover { box-shadow:6px 6px 0 var(--ink); transform:translate(-3px,-3px) }
 .nc-top { justify-content:space-between; align-items:center; display:flex }
 .nc-kind { letter-spacing:.05em; border-radius:6px; padding:3px 10px; font-size:12px; font-weight:700; line-height:1.5; display:inline-block }
 .nk-pub .nc-kind { background:var(--blue); color:#fff }
@@ -201,9 +201,13 @@ main { max-width:1440px; margin:0 auto }
 .nc-year { font-family:var(--display); color:var(--muted); font-size:26px; line-height:1 }
 .nc-title { flex:1; text-wrap:pretty; font-size:17px; font-weight:700; line-height:1.6 }
 .nc-foot { border-top:1px solid var(--hair); justify-content:space-between; align-items:flex-end; gap:12px; min-height:40px; padding-top:16px; display:flex }
+.nc-title a::after { content:""; position:absolute; inset:0; border-radius:inherit }
+.nc-source { position:relative; display:inline-flex; align-items:center; gap:3px; font-size:13px; line-height:1.5; color:var(--blue); font-weight:500; white-space:nowrap; padding:5px 0; margin:-5px 0 -5px auto }
+.nc-source:hover { text-decoration:underline }
+#publications li[aria-current] { background:var(--paper-2); box-shadow:-4px 0 var(--blue); scroll-margin-top:14px }
 .nc-meta { color:var(--muted); font-size:13px; line-height:1.5 }
 .nc-ic { flex:none; width:22px; height:22px; transition:transform .25s }
-.news-card a:hover .nc-ic { color:var(--blue); transform:translate(3px) }
+.news-card:hover .nc-ic { color:var(--blue); transform:translate(3px) }
 @media (width<=1360px) { .news-grid { grid-template-columns:repeat(2,minmax(0,1fr)) }
  }
 @media (width<=600px) { .news-grid { grid-template-columns:1fr }
@@ -373,7 +377,7 @@ details[open] .row-desc { margin-top:12px }
 .gallery-photo span { position:absolute; bottom:12px; right:12px; padding:10px; border-radius:50%; background:var(--paper-2) }
 .gallery .box-bar { padding-inline:0 }
 .gallery .box-bar>span { color:var(--blue) }
-.thumbnails { display:grid; grid-template-columns:repeat(6,1fr); gap:clamp(6px,1.1vw,16px) }
+.thumbnails { display:grid; grid-auto-flow:column; grid-auto-columns:minmax(0,1fr); gap:clamp(6px,1.1vw,16px) }
 .thumbnails button { border-radius:5px; overflow:hidden; opacity:.65 }
 .thumbnails button[aria-pressed=true] { opacity:1; outline:2px solid var(--blue); outline-offset:2px }
 .thumbnails button:hover { opacity:1 }
@@ -401,7 +405,7 @@ details[open] .row-desc { margin-top:12px }
   .section-head h2,.lang-zh .section-head h2 { gap:10px; font-size:clamp(26px,8vw,36px) }
   .count { font-size:22px }
   .news-grid { gap:10px }
-  .news-card a { gap:8px; padding:14px 16px; border-radius:12px }
+  .news-card { gap:8px; padding:14px 16px; border-radius:12px }
   .nc-title { font-size:16px; line-height:1.45 }
   .nc-year { font-size:21px }
   .nc-foot { min-height:22px; padding-top:0; border:0 }

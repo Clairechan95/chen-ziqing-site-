@@ -1,5 +1,6 @@
 {
   "news": {
+    "readArticle": "Read article",
     "title": "Recent news",
     "paper": "New publication",
     "project": "New project",
@@ -99,6 +100,8 @@
     "title": "Publications",
     "items": [
       {
+        "id": "alsic-2026",
+        "articleUrl": "https://journals.openedition.org/alsic/8761",
         "newsTitle": "Digital Storytelling and AI in French Language Teaching",
         "title": "Digital storytelling et IA en FLE : pratiques de réécriture et perceptions d’apprenants chinois",
         "titleFr": "Digital Storytelling and AI in French as a Foreign Language: Rewriting Practices and Chinese Learners’ Perceptions",
@@ -109,6 +112,7 @@
         "url": "https://doi.org/10.4000/16zps"
       },
       {
+        "id": "jinan-2026",
         "newsTitle": "From “Add-on” to “Intrinsic”: Assessing Values Education in French Courses",
         "title": "From “Add-on” to “Intrinsic”: A Project-Based Exploration of Values Education Assessment in French Language Courses for Hong Kong, Macao, Taiwan, and Overseas Chinese Students",
         "titleFr": "",
@@ -229,7 +233,7 @@
     "items": [
       { "src": "/gallery-gdtv.webp", "caption": "European Correspondent, GDTV Global Live · Paris" },
       { "src": "/gallery-opera.webp", "caption": "Interpreter for La Vie en Rose creative team · Guangzhou Opera House" },
-      { "src": "/gallery-community.webp", "caption": "Supervising Mandarin classes at Liede International Community" },
+
       { "src": "/gallery-class2.webp", "caption": "Sino-French Brand Communication micro-major — end-of-term class photo" },
       { "src": "/gallery-olympic.webp", "caption": "Student Innovation Project: French Olympics Workshop" },
       { "src": "/gallery-class3.webp", "caption": "Tourism French — project-based French video creation class" }

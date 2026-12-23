@@ -1,7 +1,7 @@
 import { useLang } from '../context/LangContext';
 import Section, { Arrow } from './Section';
 
-export default function Publications() {
+export default function Publications({ anchor }: { anchor: string }) {
   const { t: { publications } } = useLang();
   return <Section id="publications" title={publications.title} count={publications.items.length}>
     <ul className="rows">
@@ -18,7 +18,7 @@ export default function Publications() {
           </div>
           {p.url && <span className="pub-go"><Arrow className="go-ic" external /></span>}
         </>;
-        return <li key={p.title}>{p.url
+        return <li key={p.title} id={p.id} aria-current={p.id === anchor ? 'location' : undefined}>{p.url
           ? <a className="row pub-row is-link" href={p.url} target="_blank" rel="noopener">{content}</a>
           : <div className="row pub-row">{content}</div>}</li>;
       })}

@@ -1,5 +1,6 @@
 {
   "news": {
+    "readArticle": "期刊原文",
     "title": "近期动态",
     "paper": "新论文",
     "project": "新项目",
@@ -23,7 +24,7 @@
   "hero": {
     "name": "陈子晴",
     "nameEn": "Chen Ziqing",
-    "title": "法语讲师",
+    "title": "讲师",
     "department": "法语语言文学系",
     "institution": "暨南大学外国语学院",
     "email": "chenziqing95@hotmail.com",
@@ -36,7 +37,7 @@
     "title": "职业经历",
     "items": [
       {
-        "role": "法语讲师",
+        "role": "讲师",
         "org": "暨南大学外国语学院",
         "period": "2020",
         "ongoing": "至今",
@@ -99,6 +100,8 @@
     "title": "学术论文",
     "items": [
       {
+        "id": "alsic-2026",
+        "articleUrl": "https://journals.openedition.org/alsic/8761",
         "newsTitle": "法语教学中的数字故事创作与人工智能",
         "title": "法语教学中的数字故事创作与人工智能：中国学习者的文本改写实践与学习体验",
         "titleFr": "Digital storytelling et IA en FLE : pratiques de réécriture et perceptions d’apprenants chinois",
@@ -109,6 +112,7 @@
         "url": "https://doi.org/10.4000/16zps"
       },
       {
+        "id": "jinan-2026",
         "newsTitle": "从“附加”走向“内生”——港澳台侨法语课程思政评价",
         "title": "从“附加”走向“内生”——港澳台侨法语课程思政评价的项目式实践探索",
         "titleFr": "",
@@ -229,7 +233,7 @@
     "items": [
       { "src": "/gallery-gdtv.webp", "caption": "广东卫视《直播全球》欧洲特约记者，巴黎" },
       { "src": "/gallery-opera.webp", "caption": "广州大剧院《玫瑰人生》主创团队沙龙，法中口译" },
-      { "src": "/gallery-community.webp", "caption": "指导学生赴猎德国际社区开展对外汉语教学" },
+
       { "src": "/gallery-class2.webp", "caption": "微专业「中法品牌传播与新媒体实务」课程学生合影" },
       { "src": "/gallery-olympic.webp", "caption": "大创项目：法语奥运主题兴趣课" },
       { "src": "/gallery-class3.webp", "caption": "旅游法语项目式课程——法语视频创作项目学生合影" }

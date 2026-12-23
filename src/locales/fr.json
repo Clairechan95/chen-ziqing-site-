@@ -1,5 +1,6 @@
 {
   "news": {
+    "readArticle": "Lire l’article",
     "title": "Actualités récentes",
     "paper": "Publication",
     "project": "Nouveau projet",
@@ -99,6 +100,8 @@
     "title": "Publications",
     "items": [
       {
+        "id": "alsic-2026",
+        "articleUrl": "https://journals.openedition.org/alsic/8761",
         "newsTitle": "Digital storytelling et IA en FLE",
         "title": "Digital storytelling et IA en FLE : pratiques de réécriture et perceptions d’apprenants chinois",
         "titleFr": "",
@@ -109,6 +112,7 @@
         "url": "https://doi.org/10.4000/16zps"
       },
       {
+        "id": "jinan-2026",
         "newsTitle": "De l’« ajout » à l’« intrinsèque » : évaluer l’éducation aux valeurs en cours de français",
         "title": "De l’« ajout » à l’« intrinsèque » : une exploration par projet de l’évaluation de l’éducation aux valeurs dans les cours de français destinés aux étudiants de Hong Kong, Macao, Taïwan et aux étudiants chinois d’outre-mer",
         "titleFr": "",
@@ -229,7 +233,7 @@
     "items": [
       { "src": "/gallery-gdtv.webp", "caption": "Correspondante européenne, GDTV · Paris" },
       { "src": "/gallery-opera.webp", "caption": "Interprète pour La Vie en Rose · Guangzhou Opera House" },
-      { "src": "/gallery-community.webp", "caption": "Encadrement de cours de mandarin à la communauté internationale de Liede" },
+
       { "src": "/gallery-class2.webp", "caption": "Micro-diplôme Communication de marque sino-française — photo de fin de semestre" },
       { "src": "/gallery-olympic.webp", "caption": "Projet étudiant : atelier de FLE sur le thème des JO" },
       { "src": "/gallery-class3.webp", "caption": "Français du tourisme — cours de pédagogie par projet (création vidéo)" }

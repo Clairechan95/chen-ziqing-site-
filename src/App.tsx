@@ -97,7 +97,7 @@ function Site() {
         if (Math.abs(dx) > Math.max(70, 2 * Math.abs(dy))) window.location.hash = dx < 0 ? next : prev;
       }}>
       {page === 'top' && <><Hero /><News /><About /></>}
-      {page === 'research' && <><Publications /><Projects research /></>}
+      {page === 'research' && <><Publications anchor={anchor} /><Projects research /></>}
       {page === 'teaching' && <><Teaching /><Projects /></>}
       {page === 'experience' && <><Experience /><Education /><Awards /></>}
       {page === 'gallery' && <Gallery />}

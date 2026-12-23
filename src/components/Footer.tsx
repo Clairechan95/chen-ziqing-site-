@@ -2,7 +2,7 @@ import type { Page } from '../pages';
 import { ContactLinks } from './Contact';
 import { useLang } from '../context/LangContext';
 
-const lastUpdated = '2026-12-22';
+const lastUpdated = '2026-12-23';
 
 export default function Footer({ page }: { page: Page }) {
   const { t, lang } = useLang();
