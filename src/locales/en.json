@@ -156,19 +156,26 @@
     ]
   },
   "projects": {
+    "preview": {
+      "example": "Word lookup",
+      "listening": "Listening practice",
+      "zoom": "Enlarge screenshot",
+      "resultAlt": "Pronunciation and bilingual definitions of flâner",
+      "listeningAlt": "Asking for directions: predicting the destination, directions and landmarks before listening"
+    },
     "academic": "Research project",
     "practice": "Teaching projects",
     "more": "View teaching projects",
     "title": "Research and Teaching Projects",
     "items": [
       {
-        "name": "OuiOuiAI – Intelligent French Learning Platform",
-        "desc": "A self-developed web application for French learners, featuring AI-powered vocabulary lookup, word notebook, verb conjugation practice, creative dictation, and a wrong-answer tracker.",
+        "name": "AI-assisted French learning",
+        "desc": "Students can look up words in French and Chinese, save vocabulary and practise conjugation and dictation. The platform also offers guided listening and a log of mistakes for review.",
         "year": "2024–present",
-        "tag": "Self-developed",
+        "tag": "Designed and developed by me",
         "featured": true,
         "url": "https://www.ouiouiai.com/",
-        "cta": "Try it now"
+        "cta": "Visit platform"
       },
       {
         "newsTitle": "Guangdong approves a research project on foreign language teaching reform",

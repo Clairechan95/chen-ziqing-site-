@@ -1,9 +1,10 @@
 import { useLang } from '../context/LangContext';
-import Section, { Arrow } from './Section';
+import Platform from './Platform';
+import Section from './Section';
 
 export default function Projects({ research = false }: { research?: boolean }) {
   const { t: { projects } } = useLang();
-  const [platform, provincial, ...items] = projects.items;
+  const [, provincial, ...items] = projects.items;
 
   if (research) return <Section id="projects" title={projects.academic}>
     <article className="row proj-row">
@@ -20,21 +21,7 @@ export default function Projects({ research = false }: { research?: boolean }) {
   </Section>;
 
   return <Section id="practice" title={projects.practice} count={items.length + 1}>
-    <article className="window">
-      <div className="window-bar" aria-hidden="true">
-        <span className="dots"><i/><i/><i/></span><span className="url">ouiouiai.com</span>
-      </div>
-      <div className="window-body">
-        <div className="wb-top"><span className="tag tag-sun">{platform.tag}</span>
-          <span className="wb-year">{platform.year}</span></div>
-        <h3 className="wb-name">{platform.name}</h3>
-        <p className="wb-desc">{platform.desc}</p>
-        <a className="btn btn-light" href={platform.url} target="_blank" rel="noopener">
-          {platform.cta}<Arrow className="btn-ic"/>
-        </a>
-        <span className="oui" aria-hidden="true">Oui<br/>Oui</span>
-      </div>
-    </article>
+    <Platform />
     <ul className="rows">
       {items.map((item, i) => <li key={i} className="row proj-row">
         <div className="proj-side">

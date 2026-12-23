@@ -156,19 +156,26 @@
     ]
   },
   "projects": {
+    "preview": {
+      "example": "Lexique",
+      "listening": "Écoute guidée",
+      "zoom": "Agrandir la capture",
+      "resultAlt": "Transcription phonétique et définitions bilingues du verbe flâner",
+      "listeningAlt": "Demander son chemin : anticiper les informations à repérer avant l’écoute, comme la destination, les directions et les points de repère"
+    },
     "academic": "Projet de recherche",
     "practice": "Projets pédagogiques",
     "more": "Voir les projets pédagogiques",
     "title": "Projets de recherche et d’enseignement",
     "items": [
       {
-        "name": "OuiOuiAI – Plateforme intelligente d'apprentissage du français",
-        "desc": "Application web développée de manière autonome, intégrant recherche lexicale par IA, carnet de vocabulaire, exercices de conjugaison, dictée créative et suivi des erreurs.",
+        "name": "Apprentissage du français avec l’IA",
+        "desc": "Les étudiants consultent des définitions bilingues et des exemples, puis révisent le vocabulaire par la conjugaison et la dictée. La plateforme propose aussi des parcours d’écoute et un carnet d’erreurs.",
         "year": "2024–présent",
-        "tag": "Développement personnel",
+        "tag": "Conception et développement",
         "featured": true,
         "url": "https://www.ouiouiai.com/",
-        "cta": "Essayer"
+        "cta": "Accéder à la plateforme"
       },
       {
         "newsTitle": "Le Guangdong approuve un projet sur la réforme de l’enseignement des langues étrangères",
