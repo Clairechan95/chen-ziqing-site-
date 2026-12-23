@@ -8,17 +8,18 @@ export default function Platform() {
   const platform = projects.items[0];
   const preview = projects.preview;
   const shots = [
-    { src: '/ouioui-flaner.jpg', mobile: '/ouioui-flaner-mobile.jpg', label: preview.example, alt: preview.resultAlt },
-    { src: '/ouioui-listening.jpg', mobile: '/ouioui-listening-mobile.jpg', label: preview.listening, alt: preview.listeningAlt },
+    { src: '/ouioui-flaner.jpg', mobile: '/ouioui-flaner-mobile.jpg', full: '/ouioui-flaner-full.jpg', height: 1437, label: preview.example, alt: preview.resultAlt },
+    { src: '/ouioui-listening.jpg', mobile: '/ouioui-listening-mobile.jpg', full: '/ouioui-listening-full.jpg', height: 1267, label: preview.listening, alt: preview.listeningAlt },
   ];
   const [index, setIndex] = useState(0);
   const dialog = useRef<HTMLDialogElement>(null);
   const current = shots[index];
   const step = (delta: number) => setIndex(i => (i + delta + shots.length) % shots.length);
-  const screen = <picture>
-    <source media="(max-width: 600px)" srcSet={current.mobile} width="480" height="416" />
-    <img src={current.src} alt={current.alt} width="1280" height="720" loading="lazy" />
-  </picture>;
+  const viewer = useRef<HTMLDivElement>(null);
+  function openPreview() {
+    dialog.current?.showModal();
+    viewer.current?.scrollTo(0, 0);
+  }
 
   return <article className="platform" aria-labelledby="platform-title">
     <div className="platform-copy">
@@ -30,22 +31,29 @@ export default function Platform() {
         <span className="platform-name">{brand.slice(0, -2)}<span>{brand.slice(-2)}</span></span>
         {platform.name}
       </h3>
-      <p>{platform.desc}</p>
+      <p className="platform-description">{platform.desc}</p>
+      <ul className="platform-tools">
+        {preview.tools.map(tool => <li key={tool}>{tool}</li>)}
+      </ul>
       <a className="btn platform-link" href={platform.url} target="_blank" rel="noopener">
         {platform.cta}<Arrow className="btn-ic" external />
       </a>
     </div>
     <figure className="platform-preview">
       <button className="platform-screen" type="button" aria-label={preview.zoom + ' · ' + current.label}
-        onClick={() => dialog.current?.showModal()}>
+        aria-haspopup="dialog" onClick={openPreview}>
         <span className="platform-bar" aria-hidden="true">
           <span className="browser-dots"><i/><i/><i/></span>
-          <span>ouiouiai.com</span>
+          <span className="platform-address">ouiouiai.com</span>
+          <span className="platform-expand">{preview.fullPage}</span>
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round">
             <path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/>
           </svg>
         </span>
-        {screen}
+        <picture>
+          <source media="(max-width: 600px)" srcSet={current.mobile} width="520" height="890" />
+          <img src={current.src} alt={current.alt} width="1280" height="720" loading="lazy" />
+        </picture>
       </button>
       <figcaption>
         {shots.map((shot, i) =>
@@ -61,8 +69,13 @@ export default function Platform() {
         if (e.key === 'ArrowRight') step(1);
       }}>
       <div className="box-in">
-        {screen}
         <button className="x" aria-label={controls.close} onClick={() => dialog.current?.close()}>×</button>
+        <div key={current.src} className="platform-viewer" ref={viewer} tabIndex={0} role="region" aria-label={current.label}>
+          <picture>
+            <source media="(max-width: 600px)" srcSet={current.full} width="520" height={current.height} />
+            <img src={current.src} alt={current.alt} width="1280" height="720" loading="lazy" />
+          </picture>
+        </div>
         <div className="box-bar">
           <span>{index + 1} / {shots.length}</span>
           <p aria-live="polite">{current.label}</p>

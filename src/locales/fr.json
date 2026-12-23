@@ -159,6 +159,8 @@
     "preview": {
       "example": "Lexique",
       "listening": "Écoute guidée",
+      "tools": ["Dictionnaire", "Écoute guidée", "Carnet de vocabulaire", "Conjugaison", "Dictée créative", "Carnet d’erreurs"],
+      "fullPage": "Voir la page entière",
       "zoom": "Agrandir la capture",
       "resultAlt": "Transcription phonétique et définitions bilingues du verbe flâner",
       "listeningAlt": "Demander son chemin : anticiper les informations à repérer avant l’écoute, comme la destination, les directions et les points de repère"

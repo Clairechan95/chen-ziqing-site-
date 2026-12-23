@@ -165,6 +165,10 @@ main { max-width:1440px; margin:0 auto }
 .platform-screen { display:block; width:100%; background:white; border-radius:12px; overflow:hidden; color:#484e65; cursor:zoom-in; box-shadow:0 16px 36px #10184449, 0 2px 4px #0912341f }
 .platform-screen img { width:100%; height:auto; aspect-ratio:16/9; display:block }
 .platform picture { display:block }
+.platform-tools,.platform-expand { display:none }
+.platform-viewer { border-radius:14px 14px 0 0; overflow:auto; overscroll-behavior:contain }
+.platform-viewer:focus-visible { outline-offset:-3px }
+.platform .box-in .x { z-index:1 }
 .platform .box-in img { height:auto; background:#faf9f6 }
 .platform-bar { display:grid; grid-template-columns:1fr auto 1fr; align-items:center; background:#f2f3f8; border-bottom:1px solid #151c3a14; padding:8px 14px; height:36px; font-size:12px; font-weight:500; line-height:1 }
 .browser-dots { display:flex; gap:5px }
@@ -183,15 +187,35 @@ main { max-width:1440px; margin:0 auto }
   .platform .platform-link { margin-top:18px }
 }
 @media (max-width:600px) {
-  .platform { gap:20px; border-radius:14px }
-  .platform h3 { font-size:20px }
+  .platform { gap:14px; border-radius:14px }
+  .platform-copy { display:grid; grid-template-columns:1fr auto; align-items:center; gap:10px }
+  .platform-meta { gap:6px 10px; font-size:12px }
+  .platform .platform-link { grid-column:2; grid-row:1; gap:5px; margin:0; min-height:40px; padding:8px 10px; font-size:13px }
+  .platform h3 { grid-column:1/-1; margin:0; font-size:17px }
+  .site:not(.lang-zh) .platform-meta { grid-column:1/-1 }
+  .site:not(.lang-zh) .platform-link { grid-column:1/-1; grid-row:auto; justify-self:start }
+  .lang-zh .platform h3 { display:flex; align-items:baseline; gap:5px 10px; flex-wrap:wrap; letter-spacing:.02em; font-size:14px }
+  .lang-zh .platform-name { font-size:clamp(29px,8.5vw,40px); margin:0; letter-spacing:.025em }
   .platform-name { font-size:48px }
-  .platform-bar { height:29px; font-size:11px; padding:6px 10px }
-  .platform-screen img { aspect-ratio:480/416 }
+  .platform-description,.platform-address,.platform-bar .browser-dots { display:none }
+  .platform-tools { display:grid; grid-column:1/-1; grid-template-columns:repeat(2,minmax(0,1fr)); gap:6px 10px; margin-top:4px; font-size:14px; line-height:1.45; color:#f0f2ff }
+  .lang-zh .platform-tools { grid-template-columns:repeat(3,auto) }
+  .platform-tools li { display:flex; gap:7px; align-items:baseline }
+  .platform-tools li::before { content:""; flex:none; background:var(--sun); width:4px; height:4px; border-radius:50%; align-self:flex-start; margin-top:.56em }
+  .platform-preview { display:flex; flex-direction:column; width:min(100%, 330px); justify-self:center; gap:12px }
+  .platform-screen { display:flex; flex-direction:column-reverse; border-radius:16px }
+  .platform-screen picture { width:100% }
+  .platform-screen img { aspect-ratio:520/890 }
+  .platform-bar { display:flex; width:100%; justify-content:center; gap:7px; padding:0; height:38px; font-size:13px; color:#283cb2; border:0; border-top:1px solid #151c3a14 }
+  .platform-expand { display:inline }
   .platform-bar svg { width:15px; height:15px }
-  .browser-dots i { width:6px; height:6px }
-  .platform-preview figcaption button { font-size:13px; min-height:44px }
-  .platform-preview figcaption { margin-top:4px }
+  .platform-preview figcaption { order:-1; margin:0; gap:0; border-bottom:1px solid #ffffff47 }
+  .platform-preview figcaption button { flex:1; justify-content:center; padding:4px 6px; font-size:14px; min-height:44px; border-bottom:2px solid transparent }
+  .platform-preview figcaption button::before { display:none }
+  .platform-preview figcaption button[aria-pressed=true] { font-weight:700; border-color:var(--sun) }
+  .platform .box-in { width:min(520px, 100vw - 32px) }
+  .platform-viewer { max-height:calc(100vh - 130px); max-height:calc(100dvh - 130px) }
+  .platform .platform-viewer img { max-height:none; border-radius:0 }
 }
 .tag { letter-spacing:.05em; white-space:nowrap; border-radius:6px; padding:3px 10px; font-size:12px; font-weight:700; line-height:1.5; display:inline-block }
 .tag-blue { background:var(--blue); color:#fff }

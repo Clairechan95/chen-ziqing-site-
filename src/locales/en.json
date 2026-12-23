@@ -159,6 +159,8 @@
     "preview": {
       "example": "Word lookup",
       "listening": "Listening practice",
+      "tools": ["Word lookup", "Listening practice", "Vocabulary notebook", "Conjugation", "Creative dictation", "Mistake review"],
+      "fullPage": "View full page",
       "zoom": "Enlarge screenshot",
       "resultAlt": "Pronunciation and bilingual definitions of flâner",
       "listeningAlt": "Asking for directions: predicting the destination, directions and landmarks before listening"
